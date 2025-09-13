@@ -1,0 +1,28 @@
+{
+  "name": "audio-sadify-backend",
+  "services": [
+    {
+      "name": "api",
+      "type": "web",
+      "build": {
+        "type": "buildpack",
+        "buildpack": "python"
+      },
+      "run_command": "python run.py",
+      "ports": [
+        {
+          "port": 8000,
+          "protocol": "http"
+        }
+      ],
+      "env": [
+        {
+          "key": "PORT",
+          "value": "8000"
+        }
+      ],
+      "instance_type": "nano",
+      "regions": ["fra"]
+    }
+  ]
+}

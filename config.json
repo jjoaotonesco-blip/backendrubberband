@@ -1,0 +1,46 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "reload": true
+  },
+  "audio": {
+    "max_file_size_mb": 50,
+    "supported_formats": ["audio/mpeg", "audio/wav", "audio/mp3", "audio/ogg", "audio/m4a", "audio/flac"],
+    "processing_timeout_seconds": 60,
+    "sample_rates": [22050, 44100, 48000],
+    "bit_depths": [16, 24, 32]
+  },
+  "effects": {
+    "tempo": {
+      "min": 0.5,
+      "max": 2.0,
+      "default": 1.0
+    },
+    "pitch": {
+      "min": -12,
+      "max": 12,
+      "default": 0
+    },
+    "reverb_wet": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+    },
+    "delay_seconds": {
+      "min": 0.0,
+      "max": 1.5,
+      "default": 0.0
+    },
+    "delay_feedback": {
+      "min": 0.0,
+      "max": 0.95,
+      "default": 0.3
+    },
+    "lowpass": {
+      "min": 200,
+      "max": 20000,
+      "default": 20000
+    }
+  }
+}
